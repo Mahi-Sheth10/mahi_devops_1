@@ -4,6 +4,7 @@ def main():
     print("2. Subtraction")
     print("3. Multiplication")
     print("4. Division")
+    print("5. Modulus")
 
     try:
         choice = int(input("Enter your choice: "))
@@ -27,6 +28,8 @@ def main():
             print("Result:", num1 / num2)
         else:
             print("Cannot divide by zero")
+    elif choice == 5:
+        print("Result:", num1 % num2)        
     else:
         print("Invalid choice")
 
